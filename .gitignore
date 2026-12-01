@@ -13,3 +13,9 @@ build/
 # Ignore Kotlin build output directory
 .kotlin/
 out/
+
+# Real puzzle inputs (Advent of Code asks you not to share them)
+app/src/main/resources/day*.txt
+
+# macOS
+.DS_Store
