@@ -21,10 +21,10 @@ app/src/test/kotlin/org/example/days/
 ## Add a day
 
 1. Create `app/src/main/kotlin/org/example/days/DayNN.kt` implementing `Day`.
-2. Paste the puzzle sample into `sample`.
-3. Implement `part1` and `part2`.
-4. Register the day in `Runner.kt` (`NN to DayNN()`).
-5. Fill in the sample answers in `DayNNTest.kt` and remove `@Disabled`.
+2. Implement `part1` and `part2`.
+3. Register the day in `Runner.kt` (`NN to DayNN()`).
+4. Put the sample input and expected answers in `DayNNTest.kt`.
+   Parts may need different samples, as in `Day02Test`.
 
 ## Run
 
@@ -32,6 +32,8 @@ app/src/test/kotlin/org/example/days/
 ./gradlew run --args="1"     # both parts of day 1
 ./gradlew run --args="1 2"   # only part 2
 ./gradlew test               # sample tests
+./gradlew ktlintCheck        # lint (runs as part of check)
+./gradlew ktlintFormat       # auto-format
 ```
 
 Real inputs are not committed. Save yours as `app/src/main/resources/dayN.txt`

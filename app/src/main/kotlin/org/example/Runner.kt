@@ -4,14 +4,16 @@ import org.example.days.Day01
 import org.example.days.Day02
 
 /** Register every implemented day here. */
-private val days: Map<Int, Day> = mapOf(
-    1 to Day01(),
-    2 to Day02(),
-)
+private val days: Map<Int, Day> =
+    mapOf(
+        1 to Day01(),
+        2 to Day02(),
+    )
 
 fun main(args: Array<String>) {
-    val day = args.getOrNull(0)?.toIntOrNull()
-        ?: error("usage: ./gradlew run --args=\"<day> [1|2]\"")
+    val day =
+        args.getOrNull(0)?.toIntOrNull()
+            ?: error("usage: ./gradlew run --args=\"<day> [1|2]\"")
     val part = args.getOrNull(1)?.toIntOrNull()
     require(part == null || part in 1..2) { "part must be 1 or 2" }
 

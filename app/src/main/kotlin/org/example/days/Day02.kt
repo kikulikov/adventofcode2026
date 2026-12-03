@@ -6,9 +6,6 @@ import org.example.Day
  * [--- Day 2 ---](https://adventofcode.com/2026/day/2)
  */
 class Day02 : Day {
-
-    override val sample = "obbvb"
-
     override fun part1(input: List<String>): Any {
         val waypoints = "roygbv".toCharArray()
         val commands = input.joinToString("").trim().toCharArray()
@@ -16,7 +13,10 @@ class Day02 : Day {
         return calculate(commands, waypoints)
     }
 
-    private fun calculate(commands: CharArray, waypoints: CharArray): Int {
+    private fun calculate(
+        commands: CharArray,
+        waypoints: CharArray,
+    ): Int {
         var current = 0 // robot starts on red
         var total = 0
 
@@ -34,19 +34,19 @@ class Day02 : Day {
         val waypoints = "roygbv".toCharArray()
         val commands = input.joinToString("").trim().toCharArray()
 
-        val sorted = commands.sortedBy { c ->
-            when (c) {
-                'r' -> -10
-                'v' -> -9
-                'b' -> -8
-                'g' -> -7
-                'y' -> -6
-                'o' -> -5
-                else -> 1
+        val sorted =
+            commands.sortedBy { c ->
+                when (c) {
+                    'r' -> -10
+                    'v' -> -9
+                    'b' -> -8
+                    'g' -> -7
+                    'y' -> -6
+                    'o' -> -5
+                    else -> 1
+                }
             }
-        }
 
-
-        return calculate(sorted.toCharArray(), waypoints);
+        return calculate(sorted.toCharArray(), waypoints)
     }
 }

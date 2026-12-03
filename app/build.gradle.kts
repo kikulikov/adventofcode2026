@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.kotlin.jvm)
+    alias(libs.plugins.ktlint)
     application
 }
 
@@ -21,6 +22,13 @@ java {
 
 application {
     mainClass = "org.example.RunnerKt"
+}
+
+ktlint {
+    version.set(
+        libs.versions.ktlint.engine
+            .get(),
+    )
 }
 
 tasks.named<Test>("test") {
