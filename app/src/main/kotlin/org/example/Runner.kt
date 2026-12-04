@@ -2,12 +2,14 @@ package org.example
 
 import org.example.days.Day01
 import org.example.days.Day02
+import org.example.days.Day03
 
 /** Register every implemented day here. */
 private val days: Map<Int, Day> =
     mapOf(
         1 to Day01(),
         2 to Day02(),
+        3 to Day03(),
     )
 
 fun main(args: Array<String>) {
